@@ -1,0 +1,198 @@
+/* --- Home Container --- */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #2d3436;
+}
+
+/* --- Header Section --- */
+.home-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.home-container p {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* --- Metrics Box --- */
+.metrics-box {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 25px;
+  padding: 40px 50px;
+  max-width: 700px;
+  width: 90%;
+  transition: all 0.3s ease;
+}
+
+.metrics-box:hover {
+  transform: translateY(-3px);
+}
+
+/* --- Each Metric --- */
+.metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f7ff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin: 15px 0;
+  transition: all 0.3s ease;
+}
+
+.metric:hover {
+  background: #e1efff;
+}
+
+.metric h2 {
+  font-size: 1.1rem;
+  color: #34495e;
+  font-weight: 600;
+}
+
+.metric p {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0984e3;
+}
+
+/* --- Add Button --- */
+.add-btn {
+  position: fixed;
+  bottom: 40px;
+  right: 50px;
+  width: 65px;
+  height: 65px;
+  background: #0984e3;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s;
+}
+
+.add-btn:hover {
+  background: #74b9ff;
+  transform: scale(1.1);
+}
+
+/* --- Form Popup --- */
+.form-popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* --- Expense Form --- */
+.expense-form {
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 16px;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.expense-form h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.expense-form p {
+  text-align: center;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.expense-form label {
+  font-weight: 600;
+  margin-top: 12px;
+  display: block;
+  color: #2d3436;
+}
+
+.expense-form input,
+.expense-form select,
+.expense-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.expense-form input:focus,
+.expense-form select:focus,
+.expense-form textarea:focus {
+  border-color: #0984e3;
+  box-shadow: 0 0 5px rgba(9, 132, 227, 0.3);
+}
+
+/* --- Submit & Cancel Buttons --- */
+.submit-btn,
+.expense-form button[type="button"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.submit-btn {
+  background: #0984e3;
+  color: #fff;
+}
+
+.submit-btn:hover {
+  background: #74b9ff;
+}
+
+.expense-form button[type="button"] {
+  background: #dfe6e9;
+  color: #2d3436;
+}
+
+.expense-form button[type="button"]:hover {
+  background: #b2bec3;
+}
+
+/* --- Animation --- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

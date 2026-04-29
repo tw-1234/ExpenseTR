@@ -1,0 +1,93 @@
+/* --- Container --- */
+.history-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a29bfe, #74b9ff);
+  padding: 50px 20px;
+  font-family: "Poppins", sans-serif;
+  color: #2c3e50;
+}
+
+/* --- Title --- */
+.history-container h2 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+/* --- Dropdown Filter --- */
+.filter-dropdown {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  font-size: 1rem;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.filter-dropdown:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 1);
+}
+
+/* --- Table Container --- */
+.history-table {
+  width: 90%;
+  max-width: 850px;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Table Headers --- */
+.history-table th {
+  background: linear-gradient(135deg, #0984e3, #74b9ff);
+  color: #fff;
+  font-weight: 700;
+  padding: 15px;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+/* --- Table Cells --- */
+.history-table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  color: #2c3e50;
+}
+
+/* --- Row Hover Effect --- */
+.history-table tbody tr:hover {
+  background-color: rgba(9, 132, 227, 0.05);
+  transition: 0.2s;
+}
+
+/* --- No Data --- */
+.no-data {
+  text-align: center;
+  color: #636e72;
+  padding: 25px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* --- Responsive Table --- */
+@media (max-width: 600px) {
+  .history-table {
+    font-size: 0.9rem;
+  }
+
+  .filter-dropdown {
+    width: 80%;
+  }
+}

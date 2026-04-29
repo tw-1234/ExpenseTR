@@ -1,0 +1,62 @@
+.dashboard-container {
+  min-height: 100vh;
+  padding: 60px 40px;
+  background: linear-gradient(135deg, #a29bfe, #81ecec);
+  font-family: "Poppins", sans-serif;
+  color: #2d3436;
+}
+
+/* --- Title --- */
+.dashboard-container h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: left;
+  margin-bottom: 25px;
+  margin-left: 20px;
+}
+
+/* --- Tabs --- */
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-left: 20px;
+  margin-bottom: 30px;
+}
+
+.tabs button {
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.tabs button:hover {
+  background: #dfe6e9;
+}
+
+.tabs button.active {
+  background: #0984e3;
+  color: white;
+}
+
+/* --- Mountain Chart --- */
+.mountain-chart {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.mountain-chart p {
+  text-align: center;
+  font-weight: 500;
+  color: #636e72;
+}
