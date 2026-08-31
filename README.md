@@ -799,7 +799,6 @@ The video demonstrates:
 
 **[▶️ View SmartSpend Video](https://drive.google.com/file/d/1k3dgS_zNHHZ1u_r6D1xPYJ6CIQ-hfI35/view?usp=share_link)**
 
-> Make sure the Google Drive sharing permission is set to **Anyone with the link – Viewer** so that others can access the video.
 
 ---
 
