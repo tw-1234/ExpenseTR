@@ -777,28 +777,6 @@ The application was tested locally by:
 
 ---
 
-# 🔮 Future Improvements
-
-The project can be further improved by adding:
-
-* Forgot password functionality
-* Email-based authentication
-* JWT-based authentication
-* Password reset through email
-* Expense editing and deletion
-* Budget setting
-* Monthly budget alerts
-* Custom expense categories
-* More advanced analytics
-* Pie charts for category-wise spending
-* Export expenses to CSV/PDF
-* Responsive mobile design
-* Deployment of frontend and backend
-* Improved API security
-* Stronger input validation
-* Better error handling
-
----
 
 # 🎥 Demo Video
 
@@ -819,7 +797,7 @@ The video demonstrates:
 
 ### Demo Video
 
-**[▶️ View SmartSpend Demo Video on Google Drive](PASTE_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)**
+**[▶️ View SmartSpend Video](https://drive.google.com/file/d/1k3dgS_zNHHZ1u_r6D1xPYJ6CIQ-hfI35/view?usp=share_link)**
 
 > Make sure the Google Drive sharing permission is set to **Anyone with the link – Viewer** so that others can access the video.
 
